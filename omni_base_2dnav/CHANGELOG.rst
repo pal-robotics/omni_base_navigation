@@ -2,6 +2,11 @@
 Changelog for package omni_base_2dnav
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* without this modification public sim of tiago/TPro with omni-base was using pmb2 planar occupancy
+* Contributors: francescodorazio
+
 2.26.2 (2026-11-19)
 -------------------
 * Bump cmake_minimum_required to 3.10
