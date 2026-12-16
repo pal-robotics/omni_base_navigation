@@ -2,8 +2,8 @@
 Changelog for package omni_base_2dnav
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+2.26.3 (2026-12-16)
+-------------------
 * without this modification public sim of tiago/TPro with omni-base was using pmb2 planar occupancy
 * Contributors: francescodorazio
 
